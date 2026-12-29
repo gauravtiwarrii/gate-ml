@@ -5,7 +5,7 @@
    ============================================================ */
 window.GATE_ML_CONFIG = window.GATE_ML_CONFIG || {
   /* Canonical production origin (no trailing slash). */
-  SITE_URL: "https://www.hellogaurav.me",
+  SITE_URL: "https://gate.hellogaurav.me",
 
   /* Google Search Console verification token (meta name=
      "google-site-verification"). Empty = tag omitted. */

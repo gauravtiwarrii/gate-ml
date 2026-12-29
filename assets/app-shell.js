@@ -132,7 +132,7 @@
       "</ul></div>" +
       "</div>" +
       '<div class="app-footer__base">' +
-      "<span>\u00A9 " + year + " Gaurav Tiwari \u00B7 hellogaurav.me</span>" +
+      "<span>\u00A9 " + year + " Gaurav Tiwari \u00B7 gate.hellogaurav.me</span>" +
       "<span>Unofficial practice \u00B7 Not affiliated with IIT Madras / GATE</span>" +
       "</div></footer>"
     );

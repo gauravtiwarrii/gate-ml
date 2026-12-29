@@ -2526,7 +2526,7 @@
 
       var md = "# GATE ML — My Study Notes & Annotations\n\n";
 
-      md += "_Generated on " + new Date().toLocaleDateString() + " via hellogaurav.me/ml-guide_\n\n---\n\n";
+      md += "_Generated on " + new Date().toLocaleDateString() + " via gate.hellogaurav.me/ml-guide_\n\n---\n\n";
 
 
 
