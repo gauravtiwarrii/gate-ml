@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var cfg = (window.GATE_ML_CONFIG = window.GATE_ML_CONFIG || {});
-  cfg.SITE_URL = cfg.SITE_URL || "https://www.hellogaurav.me";
+  cfg.SITE_URL = cfg.SITE_URL || "https://gate.hellogaurav.me";
   cfg.AD_SLOTS = cfg.AD_SLOTS || {};
   var path = window.location.pathname || "/index.html";
   var isFile = window.location.protocol === "file:";

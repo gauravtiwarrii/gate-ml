@@ -34,7 +34,7 @@ Prefer extending Node tests that **read files** (already the pattern in `test_st
 
 | Assertion | Rationale |
 | --- | --- |
-| Canonical in `ml-guide.html` is `https://www.hellogaurav.me/ml-guide` | Prevents canonical/redirect regression |
+| Canonical in `ml-guide.html` is `https://gate.hellogaurav.me/ml-guide` | Prevents canonical/redirect regression |
 | `sitemap.xml` `<loc>` for the guide matches that URL | Same |
 | `vercel.json` contains `/ml-guide` rewrite | Routing |
 | Exactly one `<h1>` and one `<main>` | Already partly tested |
@@ -53,8 +53,8 @@ Do **not** add Lighthouse CI until a Node toolchain exists.
 ### 3.1 Production / static integrity
 
 - [ ] `ml-guide.html` opens via `python -m http.server` without console syntax errors
-- [ ] After deploy: `curl -sI https://www.hellogaurav.me/ml-guide` → 200
-- [ ] `curl -sI https://www.hellogaurav.me/ml-guide.html` → 308 or 301 to `/ml-guide` (not the reverse)
+- [ ] After deploy: `curl -sI https://gate.hellogaurav.me/ml-guide` → 200
+- [ ] `curl -sI https://gate.hellogaurav.me/ml-guide.html` → 308 or 301 to `/ml-guide` (not the reverse)
 - [ ] `GET /guide` either 301/308 to `/ml-guide` or is removed from docs/nav (today: **404**)
 - [ ] Shared header/footer still render on `/`, `/syllabus`, `/practice-da`
 
@@ -80,7 +80,7 @@ Do **not** add Lighthouse CI until a Node toolchain exists.
 
 ### 3.5 Metadata and canonical
 
-- [ ] View-source **and** live DOM canonical = `https://www.hellogaurav.me/ml-guide`
+- [ ] View-source **and** live DOM canonical = `https://gate.hellogaurav.me/ml-guide`
 - [ ] `og:url` matches
 - [ ] Title ≤ ~60 characters preferred but not mandatory; unique
 - [ ] Meta description unique and accurate (no “150 questions” unless that bank is what you mean)
